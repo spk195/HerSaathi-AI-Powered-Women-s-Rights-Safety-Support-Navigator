@@ -1,0 +1,6 @@
+{
+  "name": "HerSaathi — Women's Rights, Safety & Support Navigator",
+  "description": "An AICW Fellowship initiative helping women across India identify concerns, understand their legal rights, find verified support, and stay safe digitally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
