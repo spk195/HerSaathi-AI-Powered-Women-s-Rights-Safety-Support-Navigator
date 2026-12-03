@@ -10,15 +10,19 @@ HerSaathi is an AI-assisted platform designed to improve access to women's right
 
 ---
 
-## 📁 Project Deliverables
+
+# 📁 HerSaathi – Project Deliverables | AICW Fellowship
+
+This folder contains the key deliverables submitted as part of the AICW Fellowship for **HerSaathi – Women's Rights, Safety & Support Navigator**.
 
 | Deliverable | Description | Access |
 |---|---|---|
-| **Project Presentation** | AICW fellowship project presentation | [View PPT](Project-Presentation/) |
-| **Detailed Project Report** | Project background, objectives, methodology, implementation and outcomes | [View Report](Detailed-Project-Report/) |
-| **Project Synopsis** | Project concept, problem statement, objectives and proposed solution | [View Synopsis](Project-Synopsis/) |
-| **Project Screenshots** | Screenshots of the HerSaathi application and its core modules | [View Screenshots](Project-Screenshots/) |
-| **Project Implementation Video** | Application demonstration and project walkthrough | [Watch Demo](Project-Implementation-Video/) |
+| **Project Presentation** | AICW fellowship project presentation | [View Presentation](HerSaathi%20Project-Presentation/) |
+| **Detailed Project Report** | Project background, objectives, methodology, implementation and outcomes | [View Report](HerSaathi%20Detailed-Project-Report/) |
+| **Project Synopsis** | Project concept, problem statement, objectives and proposed solution | [View Synopsis](HerSaathi%20Project-Synopsis/) |
+| **Project Screenshots** | Screenshots of the HerSaathi application and its core modules | [View Screenshots](HerSaathi%20Project-Screenshots/) |
+| **Project Implementation Video** | Application demonstration and project walkthrough | [Watch Demo](HerSaathi%20Project-Video/) |
+
 
 ---
 
