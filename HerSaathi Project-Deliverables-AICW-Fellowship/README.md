@@ -39,7 +39,6 @@ This folder contains the key deliverables submitted as part of the AICW Fellowsh
 1. Identify My Problem
 2. Know My Rights
 3. Find My Support
-4. Protect Myself
 5. DigitalRaksha
 6. ConsentClarity
 
