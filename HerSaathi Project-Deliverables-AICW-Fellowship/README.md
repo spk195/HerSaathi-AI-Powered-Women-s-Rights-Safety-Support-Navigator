@@ -21,7 +21,7 @@ This folder contains the key deliverables submitted as part of the AICW Fellowsh
 | **Detailed Project Report** | Project background, objectives, methodology, implementation and outcomes | [View Report](HerSaathi%20Detailed-Project-Report/) |
 | **Project Synopsis** | Project concept, problem statement, objectives and proposed solution | [View Synopsis](HerSaathi%20Project-Synopsis/) |
 | **Project Screenshots** | Screenshots of the HerSaathi application and its core modules | [View Screenshots](HerSaathi%20Project-Screenshots/) |
-| **Project Implementation Video** | Application demonstration and project walkthrough | [Watch Demo](HerSaathi%20Project%20Video/) |
+| **Project Demo Video** | Application demonstration and project walkthrough | [Watch Demo](HerSaathi%20Project%20Video/) |
 
 
 ---
