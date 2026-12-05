@@ -202,9 +202,9 @@ The project brings together:
 
 ## 📂 Project Deliverables
 
-Project documentation and fellowship submission materials are organised in the repository under:
+All AICW Fellowship – Phase 1 submission materials are organised in the following folder:
 
-📁 https://github.com/spk195/HerSaathi-AI-Powered-Women-s-Rights-Safety-Support-Navigator/tree/main/HerSaathi%20Project-Deliverables-AICW-Fellowship
+📁 **[HerSaathi – AICW Fellowship Project Deliverables](https://github.com/spk195/HerSaathi-AI-Powered-Women-s-Rights-Safety-Support-Navigator/tree/main/HerSaathi%20Project-Deliverables-AICW-Fellowship)**
 
 The folder includes:
 
