@@ -4,6 +4,10 @@
 
 **Know your rights. Find support. Navigate safely.**
 
+🌐 **Live Application:** [HerSaathi](https://hersaathi.ai.studio/)
+
+💻 **Source Code:** [GitHub Repository](https://github.com/spk195/HerSaathi-AI-Powered-Women-s-Rights-Safety-Support-Navigator)
+
 HerSaathi is an AI-assisted information and support navigator designed to help women understand their rights, explore available support resources, improve their personal and digital safety, and make more informed decisions.
 
 ---
@@ -84,7 +88,7 @@ Helps users examine whether requested permissions appear consistent with the pur
 
 Google Gemini API powers two AI-assisted features in HerSaathi:
 
-| Module              | AI Functionality                                                                          |
+| **Module**          | **AI Functionality**                                                                      |
 | ------------------- | ----------------------------------------------------------------------------------------- |
 | Identify My Problem | AI-assisted understanding and categorisation of user-described concerns                   |
 | ConsentClarity      | AI-assisted analysis of privacy notices, consent text, and permission-related information |
@@ -95,7 +99,7 @@ AI-generated outputs are intended to support understanding and awareness. They s
 
 ## 🛠️ Technology Stack
 
-| Technology        | Purpose                                                               |
+| **Technology**    | **Purpose**                                                           |
 | ----------------- | --------------------------------------------------------------------- |
 | React             | Frontend application                                                  |
 | TypeScript        | Frontend development and type safety                                  |
@@ -121,6 +125,14 @@ HerSaathi was developed through an iterative design and development process.
 
 Google AI Studio is part of the development workflow, while Google Gemini API provides the runtime AI capabilities.
 
+## 🌐 Live Application
+
+The first working prototype of HerSaathi is deployed online and can be accessed through the following link:
+
+[**https://hersaathi.ai.studio/**](https://hersaathi.ai.studio/)
+
+Visitors can explore the five core modules and experience the application's current functionality.
+
 ## 🔐 Responsible AI & Safety
 
 HerSaathi follows these guiding principles:
@@ -134,9 +146,9 @@ HerSaathi follows these guiding principles:
 
 ## 🚧 Project Status
 
-**Current Stage: First Working Prototype – Developed**
+**Current Stage: First Working Prototype – Deployed Online**
 
-The first working prototype of HerSaathi has been developed with five core modules:
+The first working prototype of HerSaathi has been developed and deployed online with five core modules:
 
 1. Identify My Problem
 2. Know My Rights
@@ -153,6 +165,7 @@ The prototype includes:
 - Digital-safety awareness through DigitalRaksha.
 - AI-assisted privacy and consent analysis through ConsentClarity.
 - Initial project documentation and source-code organisation.
+- A publicly accessible prototype link.
 
 Further functional testing, refinement, resource verification, and feature improvements will continue in subsequent development stages.
 
@@ -169,6 +182,7 @@ Further functional testing, refinement, resource verification, and feature impro
 - [x] Backend development using Node.js and Express
 - [x] Initial working prototype
 - [x] Project documentation and repository organisation
+- [x] Prototype deployment and live application link
 - [ ] Further functional testing and refinement
 - [ ] Expanded resource verification and coverage
 - [ ] Additional improvements based on evaluation and feedback
@@ -190,14 +204,14 @@ The project brings together:
 
 Project documentation and fellowship submission materials are organised in the repository under:
 
-**HerSaathi Project Deliverables – AICW Fellowship&#x20;**
+**HerSaathi Project Deliverables – AICW Fellowship**
 
 The folder includes:
 
-- **Project Synopsis**&#x20;
+- **Project Synopsis**
 - **Detailed Project Report**
-- **Project Presentation**&#x20;
-- **Project Screenshots**&#x20;
+- **Project Presentation**
+- **Project Screenshots**
 - **Project Walkthrough Video**
 
 ## ⚠️ Disclaimer
@@ -215,4 +229,5 @@ For emergencies in India, users should contact the appropriate emergency service
 ---
 
 *Building technology that makes information more accessible, understandable, and empowering.* 🌸
+
 
