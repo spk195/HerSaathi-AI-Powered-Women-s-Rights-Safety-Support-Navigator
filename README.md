@@ -204,7 +204,7 @@ The project brings together:
 
 Project documentation and fellowship submission materials are organised in the repository under:
 
-**HerSaathi Project Deliverables – AICW Fellowship**
+📁 HerSaathi – AICW Fellowship Project Deliverables
 
 The folder includes:
 
