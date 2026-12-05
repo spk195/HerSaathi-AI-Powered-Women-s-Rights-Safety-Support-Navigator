@@ -4,168 +4,215 @@
 
 **Know your rights. Find support. Navigate safely.**
 
+HerSaathi is an AI-assisted information and support navigator designed to help women understand their rights, explore available support resources, improve their personal and digital safety, and make more informed decisions.
+
 ---
 
 ## 🌍 About the Project
 
-HerSaathi is an AI-assisted platform designed to make information about women's rights, safety, digital protection, and support services easier to understand and access.
+Women may face difficulties identifying the right resources, understanding legal rights, navigating support systems, or finding reliable assistance. Relevant information is often scattered across government portals, legal resources, helplines, NGOs, and digital platforms.
 
-Women may face challenges in identifying the right resources, understanding legal rights, navigating government services, or finding reliable support organisations. Relevant information is often scattered across multiple websites and may be difficult to understand.
+**HerSaathi aims to bridge this information gap** through an accessible platform that brings women's rights awareness, support discovery, personal safety, and digital protection resources together.
 
-HerSaathi aims to bridge this information gap through a user-friendly platform that helps users identify their concerns, explore relevant information, understand available options, and navigate verified support resources.
+The platform combines structured information and AI-assisted analysis to help users understand their concerns, explore relevant information, and identify possible next steps.
 
 ## 🎯 Problem Statement
 
-Women often struggle to access reliable, understandable, and actionable information regarding their rights, safety, legal remedies, and support services.
+Women often struggle to access reliable, understandable, and actionable information about their rights, safety, legal protections, and support services.
 
-Information is fragmented across government portals, legal resources, helplines, NGOs, and online platforms. This creates barriers to awareness, accessibility, and informed decision-making.
+Information is fragmented across multiple sources and may be difficult to interpret or navigate. This can create barriers to awareness, accessibility, and informed decision-making.
 
-HerSaathi aims to make this information more accessible through a structured, AI-assisted navigation experience.
+HerSaathi addresses this challenge through a structured, user-friendly information and navigation platform.
 
 ## 💡 Proposed Solution
 
-HerSaathi will provide a guided platform where users can:
+HerSaathi provides a guided platform with five interconnected modules through which users can:
 
-- Identify and categorise their concerns.
-- Understand relevant rights and available options in simple language.
-- Discover support organisations and services.
-- Access personal and digital safety information.
-- Better understand digital consent, privacy notices, and app permissions.
+- Identify and better understand their concerns.
+- Explore women's rights and relevant legal information.
+- Discover support organisations and assistance pathways.
+- Access personal and digital safety guidance.
+- Understand digital consent, privacy notices, and application permissions.
 
-The platform is designed as an information and navigation tool—not a replacement for professional legal advice or emergency services.
-
----
+The platform is designed as an educational and information-navigation tool. It does not replace professional legal advice or emergency services.
 
 ## 🧩 Core Modules
 
 ### 1. 🔎 Identify My Problem
-A guided interface that helps users identify and categorise their concerns, making it easier to navigate to relevant information and resources.
+
+A guided experience that helps users identify and describe their concerns.
+
+Google Gemini API supports AI-assisted understanding and categorisation of user-described issues, helping users navigate towards relevant information, available options, and possible support pathways.
 
 ### 2. ⚖️ Know My Rights
-Accessible, plain-language information about women's rights, relevant laws, legal protections, and possible options, supported by reliable sources.
+
+Provides accessible, plain-language information about women's rights, relevant laws, legal protections, and available options, supported by relevant legal and informational sources.
 
 ### 3. 🤝 Find My Support
-A searchable directory of verified support resources, including relevant organisations, services, and official assistance channels.
 
-### 4. 🛡️ Protect Myself
+Helps users discover relevant support resources, organisations, services, and official assistance channels.
 
-Safety information and digital protection resources, including:
+### 4. 🛡️ DigitalRaksha
 
-- Personal safety awareness
+A digital-safety awareness module that helps users recognise online risks and understand protective measures and reporting pathways.
+
+Topics include:
+
 - Cybercrime and online harassment awareness
-- Digital identity protection
-- Online fraud awareness
+- Digital identity and privacy protection
+- Online fraud and scam awareness
+- Safer digital practices
 - Reporting and support pathways
 
-#### DigitalRaksha
-A digital safety component focused on helping users recognise online risks and understand protective steps and reporting options.
+### 5. 🔐 ConsentClarity
 
-#### ConsentClarity
-A digital consent awareness component designed to explain privacy notices, app permissions, terms and conditions, and digital consent in simple language.
+An AI-assisted digital consent and privacy awareness module powered by Google Gemini API.
 
----
+It helps users understand:
+
+- Privacy notices and policies
+- App permissions and access requests
+- Terms and conditions
+- Digital consent and data-use practices
+- The relationship between requested permissions and stated purposes
+
+**Signature Feature – Permission vs Purpose Checker**
+
+Helps users examine whether requested permissions appear consistent with the purposes described in the provided notice or request.
 
 ## 🤖 Role of Artificial Intelligence
 
-AI may assist the platform with:
+Google Gemini API powers two AI-assisted features in HerSaathi:
 
-- Concern categorisation
-- Simplifying complex information
-- Explaining privacy notices and permissions
-- Guided navigation to relevant resources
-- Making information more accessible
+| Module              | AI Functionality                                                                          |
+| ------------------- | ----------------------------------------------------------------------------------------- |
+| Identify My Problem | AI-assisted understanding and categorisation of user-described concerns                   |
+| ConsentClarity      | AI-assisted analysis of privacy notices, consent text, and permission-related information |
 
-AI-generated information will be designed to prioritise reliable sources, transparency, privacy, and responsible use.
+The other modules primarily provide structured information, awareness content, and navigation to relevant resources.
 
----
+AI-generated outputs are intended to support understanding and awareness. They should not be treated as definitive legal conclusions or professional advice.
 
-## 🛠️ Proposed Technology Stack
+## 🛠️ Technology Stack
 
-| Technology | Purpose |
-|---|---|
-| Python | Core programming language |
-| Streamlit | Web application prototype |
-| LLM / AI API | AI-assisted explanations and navigation |
-| GitHub | Version control and project development |
-| CSV / SQLite | Initial resource and information storage |
+| Technology        | Purpose                                                               |
+| ----------------- | --------------------------------------------------------------------- |
+| React             | Frontend application                                                  |
+| TypeScript        | Frontend development and type safety                                  |
+| Vite              | Frontend development and build tooling                                |
+| Node.js           | Backend runtime                                                       |
+| Express.js        | Backend API and server                                                |
+| Google Gemini API | AI-assisted analysis in Identify My Problem and ConsentClarity        |
+| Google AI Studio  | AI-assisted application redevelopment and Gemini integration workflow |
+| Git               | Version control                                                       |
+| GitHub            | Source-code hosting and project repository                            |
 
-*Technologies are proposed and will be implemented progressively during development.*
+### 🎨 Design and Development Approach
 
----
+HerSaathi was developed through an iterative design and development process.
+
+- **Initial Visual Design:** Lovable was used during the initial visual-design and interface-prototyping stage.
+- **Visual Reference and Prompting:** Screenshots and visual references from the initial design were used to guide prompts and subsequent application redevelopment.
+- **Application Redevelopment:** Google AI Studio was used during the subsequent development stage to build and refine the application.
+- **Frontend Development:** React, TypeScript, and Vite.
+- **Backend Development:** Node.js and Express.
+- **AI Integration:** Google Gemini API was integrated into Identify My Problem and ConsentClarity.
+- **Version Control:** Git and GitHub were used to maintain and organise the source code.
+
+Google AI Studio is part of the development workflow, while Google Gemini API provides the runtime AI capabilities.
 
 ## 🔐 Responsible AI & Safety
 
-HerSaathi is being designed with the following principles:
+HerSaathi follows these guiding principles:
 
 - **Privacy by Design:** Minimise the collection of personal and sensitive information.
 - **Responsible AI:** AI-generated explanations should not be treated as definitive legal advice.
-- **Source Transparency:** Legal and support information should be linked to reliable sources wherever possible.
-- **User Safety:** Avoid unsafe recommendations and provide appropriate support pathways.
-- **Accessibility:** Use simple language and a user-friendly design.
-- **Human Support:** Encourage appropriate professional or official assistance when required.
-
----
+- **Source Transparency:** Link legal and support information to relevant sources wherever available.
+- **User Safety:** Encourage safe choices and appropriate support pathways.
+- **Accessibility:** Present information in simple, understandable language.
+- **Human Support:** Encourage professional or official assistance when required.
 
 ## 🚧 Project Status
 
-**Current Stage: Research, Planning & Prototype Development**
+**Current Stage: First Working Prototype – Developed**
 
-Project development is progressing through:
+The first working prototype of HerSaathi has been developed with five core modules:
 
-- Problem identification and project planning
-- Module and feature design
-- Research and source verification
-- Prototype development
-- Testing and refinement
+1. Identify My Problem
+2. Know My Rights
+3. Find My Support
+4. DigitalRaksha
+5. ConsentClarity
 
-The initial prototype will focus on essential features before expanding into advanced AI capabilities.
+The prototype includes:
 
----
+- React and TypeScript frontend with Vite.
+- Node.js and Express backend.
+- Google Gemini API integration in Identify My Problem and ConsentClarity.
+- Rights-awareness and support-discovery information.
+- Digital-safety awareness through DigitalRaksha.
+- AI-assisted privacy and consent analysis through ConsentClarity.
+- Initial project documentation and source-code organisation.
+
+Further functional testing, refinement, resource verification, and feature improvements will continue in subsequent development stages.
 
 ## 🗺️ Development Roadmap
 
 - [x] Project concept and problem identification
-- [x] Initial project synopsis
+- [x] Initial project synopsis and planning
 - [x] GitHub repository setup
-- [ ] Research and verification of reliable sources
-- [ ] UI/UX design and user flow
-- [ ] Basic Streamlit prototype
-- [ ] Know My Rights module
-- [ ] Find My Support directory
-- [ ] Digital safety resources
-- [ ] ConsentClarity prototype
-- [ ] AI integration
-- [ ] Testing and feedback
-- [ ] Improvements based on mentor guidance
-
----
+- [x] Initial UI/UX exploration and visual prototyping
+- [x] Application redevelopment using Google AI Studio
+- [x] Development of five core modules
+- [x] Gemini API integration for Identify My Problem
+- [x] Gemini API integration for ConsentClarity
+- [x] Backend development using Node.js and Express
+- [x] Initial working prototype
+- [x] Project documentation and repository organisation
+- [ ] Further functional testing and refinement
+- [ ] Expanded resource verification and coverage
+- [ ] Additional improvements based on evaluation and feedback
+- [ ] Future feature development
 
 ## 🎓 Project Context
 
-Developed as part of an AI-focused fellowship project.
+HerSaathi was developed as part of an AI-focused fellowship project.
 
-The project combines interests in:
+The project brings together:
 
 - Artificial Intelligence
 - Women's rights and empowerment
 - Legal awareness
-- Digital safety
+- Digital safety and privacy
 - Responsible technology
 
----
+## 📂 Project Deliverables
+
+Project documentation and fellowship submission materials are organised in the repository under:
+
+**HerSaathi Project Deliverables – AICW Fellowship&#x20;**
+
+The folder includes:
+
+- **Project Synopsis**&#x20;
+- **Detailed Project Report**
+- **Project Presentation**&#x20;
+- **Project Screenshots**&#x20;
+- **Project Walkthrough Video**
 
 ## ⚠️ Disclaimer
 
 HerSaathi is an educational and informational project intended to improve awareness and navigation of available resources.
 
-It does not provide professional legal advice, medical advice, counselling, or emergency response services. Users should contact qualified professionals or appropriate official services for assistance.
+It does not provide professional legal advice, medical advice, counselling, or emergency response services. AI-generated information may require independent verification. Users should contact qualified professionals or appropriate official services for assistance.
 
----
+For emergencies in India, users should contact the appropriate emergency services.
 
 ## 👩‍💻 Project Repository
 
-GitHub: [HerSaathi Repository](https://github.com/spk195/HerSaathi-AI-Powered-Women-s-Rights-Safety-Support-Navigator)
+**GitHub:** [HerSaathi – AI-Powered Women's Rights, Safety & Support Navigator](https://github.com/spk195/HerSaathi-AI-Powered-Women-s-Rights-Safety-Support-Navigator)
 
 ---
 
-*Building technology that makes information more accessible, understandable, and empowering.*
+*Building technology that makes information more accessible, understandable, and empowering.* 🌸
+
