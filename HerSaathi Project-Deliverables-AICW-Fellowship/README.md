@@ -46,7 +46,7 @@ This directory brings together the project documentation, presentation, applicat
 | -------------------- | ---------------------------------------------------------------------------------------------------------------- |
 | Live Web Application | [Explore HerSaathi](https://hersaathi.ai.studio/)                                                                |
 | GitHub Source Code   | [Open GitHub Repository](https://github.com/spk195/HerSaathi-AI-Powered-Women-s-Rights-Safety-Support-Navigator) |
-| Project Walkthrough  | [Watch HerSaathi on YouTube](PASTE_YOUTUBE_UNLISTED_LINK_HERE)                                                   |
+| Project Walkthrough  | [Watch HerSaathi on YouTube](https://youtu.be/vKlAQjgOSAs)                                                   |
 
 ---
 
