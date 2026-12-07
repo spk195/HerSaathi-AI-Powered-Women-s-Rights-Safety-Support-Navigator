@@ -36,7 +36,7 @@ This directory brings together the project documentation, presentation, applicat
 | **Detailed Project Report**   | Project background, objectives, methodology, implementation, and outcomes                           | [View Report](HerSaathi_OCT_Project_Report.docx)         |
 | **Project Synopsis**          | Project concept, problem statement, objectives, and proposed solution                               | [View Synopsis](HerSaathi_NOV_Project_Synopsis.docx)     |
 | **Project Screenshots**       | Screenshots of the HerSaathi application and its five core modules                                  | [View Screenshots](HerSaathi%20Project-Screenshots/)     |
-| **Project Walkthrough Video** | Original video demonstrating the deployed application and its core features                         | [View Original Video](HerSaathi%20Project%20Video/)      |
+| **Project Walkthrough Video** | Original video demonstrating the deployed application and its core features                         | [View Original Video](https://youtu.be/vKlAQjgOSAs)      |
 
 ---
 
